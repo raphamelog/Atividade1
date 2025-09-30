@@ -1,0 +1,19 @@
+ 
+ Android Studio 
+Clicar em Virtual Device Manager
+para fixar o emulador: quadrado, configuração, emulador 
+ir na pasta mobile 
+digitar cmd
+npx create-expo-app@latest Atv1 --template 
+yes
+Blank 
+cd Atv1
+dir
+npm run android 
+yes
+a (caso n abrir o Android) 
+code . (para abrir o código) 
+ 
+indo no app.js
+digitar "ola mundo"
+ 
